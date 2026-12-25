@@ -20,4 +20,4 @@ jobs:
   build:
     uses: Morii-OS/.github/.github/workflows/build-component.yml@main
     with:
-      dependencies: qt6-base-dev qt6-base-private-dev qt6-declarative-dev qt6-declarative-private-dev librsvg2-dev
+      packages: qt6-base-dev qt6-base-private-dev qt6-declarative-dev qt6-declarative-private-dev librsvg2-dev
